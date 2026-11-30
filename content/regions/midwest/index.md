@@ -14,5 +14,6 @@ authors:
   - map-name-nick-orgtitle-cleveland-city-organizer
   - map-name-david-orgtitle-cincinnati-city-lead-bio-just-a-normal-guy-trying-to-do-his-part-for-our-democracy-picture-uploads-black-david-webp
   - map-name-patty-orgtitle-cleveland-lead-bio-tea-enthusiast-picture-uploads-patty-webp
+  - map-name-msu-ben-bio-a-liberal-who-preaches-americanism-and-globalization-orgtitle-msu-lead-picture-uploads-2timeline_1_01_06_01_18-webp
 photos: []
 ---
