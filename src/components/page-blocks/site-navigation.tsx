@@ -288,8 +288,8 @@ export function SiteNavigation() {
         </div>
 
         <details
-          className={`group left-6 top-[calc(env(safe-area-inset-top)+1.5rem)] z-50 ${
-            isScrolled ? "fixed header-desktop:block" : "absolute header-desktop:hidden"
+          className={`group fixed left-[calc(env(safe-area-inset-left)+1.5rem)] top-[calc(env(safe-area-inset-top)+1rem)] z-50 header-desktop:top-[calc(env(safe-area-inset-top)+1.5rem)] ${
+            isScrolled ? "" : "header-desktop:hidden"
           }`}
           onToggle={handleMobileMenuToggle}
           ref={mobileMenuRef}
