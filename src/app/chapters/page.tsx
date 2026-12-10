@@ -3,7 +3,7 @@ import { SiteHeader } from "@/components/page-blocks/site-header";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Chapter | Digital Ground Game",
+  title: "Chapters | Digital Ground Game",
   description: "Express interest in starting a Digital Ground Game chapter.",
 };
 
