@@ -16,9 +16,9 @@ const primaryNavItems: {
   iconClassName?: string;
 }[] = [
   {
-    label: "Register",
-    href: "/register",
-    iconName: "business-product-check",
+    label: "Chapters",
+    href: "/chapters",
+    iconName: "navigation-compass",
   },
   {
     label: "Merch",
