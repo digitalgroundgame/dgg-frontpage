@@ -184,6 +184,18 @@ export default function Home() {
         </div>
       </section>
 
+      <BrandCtaSection
+        body={[
+          "Ground Game to Ground Control – local chapter launch in 10...9...",
+        ]}
+        cta={{
+          href: "/chapters",
+          icon: "navigation-compass",
+          label: "Start a Chapter",
+        }}
+        title="Bring Digital Ground Game to your community"
+      />
+
       <section
         aria-label="Digital Ground Game members"
         className="relative h-[34vh] min-h-72 w-full overflow-hidden sm:h-[44vh] md:h-[56vh] lg:h-[70vh] lg:min-h-[28rem]"
